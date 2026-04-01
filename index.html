@@ -322,8 +322,8 @@
         const cpa = data.pedidos > 0 ? data.ads / data.pedidos : 0;
         const roi = data.ads > 0 ? (data.faturado - data.ads) / data.ads : 0;
 
-        const formatMoney = (val) => new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(val);
-        const formatInt = (val) => new Intl.NumberFormat('pt-BR').format(val);
+        const formatMoney = (val) => new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'BRL' }).format(val);
+        const formatInt = (val) => new Intl.NumberFormat('es-AR').format(val);
         const formatPercent = (val) => (val * 100).toFixed(2) + '%';
 
         const content = document.getElementById('dashboard-content');
